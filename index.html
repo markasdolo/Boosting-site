@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="A free toolkit to plan authentic TikTok promotion, share your videos, and grow an engaged audience.">
+  <title>Boosting — Grow with real people</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Boosting home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+      <span>boosting<span class="brand-period">.</span></span>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="#how-it-works" data-i18n="navHow">How it works</a>
+      <a href="#toolkit" data-i18n="navToolkit">Toolkit</a>
+      <label class="language-picker">
+        <span class="sr-only" data-i18n="languageLabel">Language</span>
+        <select id="language-select" aria-label="Choose language">
+          <option value="en">🌐 English</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="pt">Português</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="zh">中文</option>
+          <option value="hi">हिन्दी</option>
+          <option value="ar">العربية</option>
+        </select>
+      </label>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span data-i18n="eyebrow">THE REAL-GROWTH TOOLKIT</span></div>
+        <h1 data-i18n="heroTitle">Good content<br>deserves <em>real</em> reach.</h1>
+        <p class="hero-description" data-i18n="heroDescription">Plan your next TikTok promotion, share it with your community, and build an audience that actually cares.</p>
+        <a class="text-link" href="#how-it-works"><span data-i18n="heroLink">See how it works</span><span aria-hidden="true"> ↘</span></a>
+        <div class="trust-row"><div class="avatar-stack" aria-hidden="true"><i>A</i><i>M</i><i>J</i><i>+</i></div><span data-i18n="trustText">Made for creators, not bots</span></div>
+      </div>
+      <div class="hero-art" aria-label="Creator growth illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-spark spark-a">✳</div><div class="art-spark spark-b">✦</div><div class="art-spark spark-c">✳</div>
+        <div class="phone-card">
+          <div class="phone-top"><span></span><span></span><span></span></div>
+          <div class="video-art"><div class="video-sun"></div><div class="video-mountain mountain-one"></div><div class="video-mountain mountain-two"></div><div class="play-button">▶</div><div class="video-caption">make it<br>matter.</div></div>
+          <div class="phone-meta"><div class="creator-line"><div class="mini-avatar">✿</div><div><b>@yourcreativecorner</b><small>original sound · creator</small></div></div><div class="side-reactions"><span>♡<small>real fans</small></span><span>↗<small>your people</small></span></div></div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">↗</span><span><b data-i18n="floatingReach">Reach, the right way</b><small data-i18n="floatingCommunity">Community first</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-icon note-pink">✦</span><span><b data-i18n="floatingReal">100% authentic</b><small data-i18n="floatingNoBots">No bots. No fake engagement.</small></span></div>
+      </div>
+    </section>
+
+    <section class="workspace" aria-labelledby="workspace-title">
+      <div class="workspace-heading">
+        <div><div class="section-kicker" data-i18n="workspaceKicker">YOUR NEXT MOVE</div><h2 id="workspace-title" data-i18n="workspaceTitle">Give your video a game plan.</h2></div>
+        <span class="free-pill"><span>✦</span> <span data-i18n="freePill">Free creator toolkit</span></span>
+      </div>
+      <form id="video-form" class="url-form" novalidate>
+        <label class="sr-only" for="video-url" data-i18n="urlLabel">TikTok video link</label>
+        <span class="input-link-icon" aria-hidden="true">↗</span>
+        <input id="video-url" type="url" placeholder="Paste your TikTok video link here" autocomplete="url" data-i18n-placeholder="urlPlaceholder">
+        <button id="analyze-button" type="submit"><span class="button-label" data-i18n="createPlan">Create my plan</span><span class="button-arrow" aria-hidden="true">→</span></button>
+      </form>
+      <p class="form-note" id="form-note"><span class="lock-icon">⌁</span> <span data-i18n="formNote">Your link is only used to create a shareable promotion plan. We never ask for your TikTok password.</span></p>
+      <div id="result" class="result-panel" hidden aria-live="polite"></div>
+    </section>
+
+    <section class="steps-section" id="how-it-works">
+      <div class="steps-intro"><div class="section-kicker" data-i18n="howKicker">SIMPLE. HUMAN. EFFECTIVE.</div><h2 data-i18n="howTitle">Growth is better<br>when it's <em>genuine.</em></h2><p data-i18n="howDescription">There are no shortcuts to a community. Just thoughtful ways to help the right people find what you make.</p></div>
+      <div class="steps-list">
+        <article class="step-card"><div class="step-number">01</div><div class="step-icon icon-lilac">↗</div><div><h3 data-i18n="stepOneTitle">Add your video</h3><p data-i18n="stepOneText">Paste a public TikTok link to build a plan around your post.</p></div></article>
+        <article class="step-card"><div class="step-number">02</div><div class="step-icon icon-yellow">✦</div><div><h3 data-i18n="stepTwoTitle">Make it shareable</h3><p data-i18n="stepTwoText">Get a ready-to-send link and practical ideas for your audience.</p></div></article>
+        <article class="step-card"><div class="step-number">03</div><div class="step-icon icon-mint">♡</div><div><h3 data-i18n="stepThreeTitle">Connect for real</h3><p data-i18n="stepThreeText">Invite genuine views, likes, and shares from people who choose to engage.</p></div></article>
+      </div>
+    </section>
+
+    <section class="toolkit" id="toolkit">
+      <div class="toolkit-heading"><div><div class="section-kicker" data-i18n="toolkitKicker">MADE FOR THE LONG GAME</div><h2 data-i18n="toolkitTitle">Your creator toolkit.</h2></div><p data-i18n="toolkitDescription">Small, useful nudges. No fake numbers or empty promises.</p></div>
+      <div class="toolkit-grid">
+        <article class="tool-card"><div class="tool-icon share-icon">↗</div><h3 data-i18n="toolShareTitle">Easy sharing</h3><p data-i18n="toolShareText">Share your video with a message that sounds like you.</p></article>
+        <article class="tool-card"><div class="tool-icon idea-icon">✦</div><h3 data-i18n="toolIdeaTitle">Promotion prompts</h3><p data-i18n="toolIdeaText">Thoughtful ideas for inviting your community to join in.</p></article>
+        <article class="tool-card"><div class="tool-icon save-icon">▤</div><h3 data-i18n="toolSaveTitle">Saved plans</h3><p data-i18n="toolSaveText">Keep your latest plans on this device and pick up anytime.</p></article>
+      </div>
+    </section>
+
+    <section class="closing-banner"><div class="closing-mark">✳</div><div><h2 data-i18n="closingTitle">Create something worth sharing.</h2><p data-i18n="closingText">Your next real fan is one good share away.</p></div><a href="#workspace-title" class="closing-button"><span data-i18n="closingButton">Build a plan</span> <span>↑</span></a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span>boosting<span class="brand-period">.</span></span></a><p data-i18n="footerText">Built for authentic creator growth. Not affiliated with TikTok.</p><a href="#how-it-works" data-i18n="footerHow">How it works</a></footer>
+</body>
+</html>
